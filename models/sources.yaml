@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: thelook_ecommerce
+    description: "Données brutes de la plateforme e-commerce The Look"
+    database: bigquery-public-data
+    schema: thelook_ecommerce
+    tables:
+      - name: users
+      - name: orders
+      - name: order_items
+      - name: products
